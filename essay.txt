@@ -1,0 +1,22 @@
+Q1- it's how node js preform and prevent it from blocking by diving the single thread in node js into virtual threads
+and it's priorty is 
+1-time operations that are ready
+2-os operations ready to excute
+3-long term operations ready to excute
+
+
+Q2-it's responsable for virtual thread that handel the async functions
+
+
+Q3- js is single threaded but if a function will take time to excute it goes for another function to excute 
+
+
+Q4- call stack is the place where the code is excuted line by line while the event queue is the place where the ready
+function is wating to excute event loop cheacks if the call stack is empty or not if it's empty it excutes the functions
+in the event queue
+
+Q5-the main thread controls the 4 virtual threads we can set the thread the thread pool in the terminal by writing
+the number of the virtula threads we need and the deafult is 4 process.env.UV_THREADPOOL_SIZE =
+
+Q6- it handels the blocking and the non blocking by choosing wether to stop the main thread or not if blocking it will
+wait until it complete it's excution and then complete the code while if it's non blocking it will use the event loop
